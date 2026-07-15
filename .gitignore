@@ -1,0 +1,9 @@
+# Ignore the local configuration secrets file
+.env
+
+# Ignore the Python virtual environment folder
+venv/
+
+# Ignore Python runtime cache files
+__pycache__/
+*.pyc
